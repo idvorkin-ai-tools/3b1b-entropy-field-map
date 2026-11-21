@@ -132,6 +132,8 @@ HEAD = """<!DOCTYPE html>
 TAIL = """  </div>
 </main>
 <footer>Captions published by 3Blue1Brown with the video, regrouped into paragraphs for reading and searching. The lesson is Grant Sanderson&#39;s; this page links to it, it does not replace it.</footer>
+<!-- Private comments mode, inert unless ?annotate=1 (see assets/annotate.js in idvorkin-ai-tools.github.io) -->
+<script src="https://idvorkin-ai-tools.github.io/assets/annotate.js" defer></script>
 </body>
 </html>
 """
