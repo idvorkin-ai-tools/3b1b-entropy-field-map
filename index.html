@@ -132,15 +132,15 @@
       <li><b>Measure the entropy of English yourself.</b> Take any book from Project Gutenberg. Compute the entropy of the letter distribution, then of letter pairs given the previous letter, then of triples. Watch the bits-per-character number fall with each order, and compare against the estimates in <a class="lnk" href="parts/p05.html">P5</a>.</li>
       <li><b>Show the compressor and the model are the same object.</b> Take any small language model, compute its average cross-entropy in bits per character on a held-out text, multiply by the character count, and compare against what <span class="mono">gzip</span>, <span class="mono">xz</span> and <span class="mono">zstd</span> produce on the same file. Details in <a class="lnk" href="parts/p12.html">P12</a>.</li>
       <li><b>Play the Wordle solver.</b> Implement the entropy-of-the-split scoring from <a class="lnk" href="parts/p16.html">P16</a> over the official word list, look at your top openers, then re-read <a class="lnk" href="parts/p18.html">P18</a> and check your pattern-matching code against the duplicate-letter cases that bit Grant.</li>
-      <li><b>Convince yourself cross-entropy is a proper scoring rule.</b> Fix a true distribution over three outcomes, then grid-search over reported distributions and plot the expected loss. Confirm the minimum sits exactly at the truth, and that squared error does not have the same property in the same way. Argument in <a class="lnk" href="parts/p13.html">P13</a>.</li>
+      <li><b>Convince yourself cross-entropy is a proper scoring rule.</b> Fix a true distribution over three outcomes, then grid-search over reported distributions and plot the expected loss. Confirm the minimum sits exactly at the truth, then do the same for squared error and for a score that simply pays <span class="mono">q(x)</span>: squared error passes too, the linear one does not. Argument in <a class="lnk" href="parts/p13.html">P13</a>.</li>
     </ol>
   </section>
 
   <section id="refs">
     <div class="arc-head"><span class="idx">06</span><h2>Sources</h2></div>
     <div class="links">
-      <a href="https://youtu.be/l6DKRf-fAAM" target="_blank" rel="noopener"><b>Reinventing Entropy</b><span>3Blue1Brown, 7 Jun 2026, 32 min — Compression is Intelligence, Part 1</span></a>
-      <a href="https://youtu.be/GlYgs6v2YfU" target="_blank" rel="noopener"><b>But what is cross-entropy?</b><span>3Blue1Brown, 16 Jul 2026, 34 min — Compression is Intelligence, Part 2</span></a>
+      <a href="https://youtu.be/l6DKRf-fAAM" target="_blank" rel="noopener"><b>Reinventing Entropy</b><span>3Blue1Brown, 7 Jun 2026, 32 min — Compression is Intelligence, Part 1 (now titled "How to invent entropy")</span></a>
+      <a href="https://youtu.be/GlYgs6v2YfU" target="_blank" rel="noopener"><b>But what is cross-entropy?</b><span>3Blue1Brown, 16 Jul 2026, 34 min — Compression is Intelligence, Part 2 (now titled "Cross-entropy: Compression ratios as loss functions")</span></a>
       <a href="https://youtu.be/v68zYyaEmEA" target="_blank" rel="noopener"><b>Solving Wordle using information theory</b><span>3Blue1Brown, 6 Feb 2022, 31 min</span></a>
       <a href="https://youtu.be/fRed0Xmc2Wg" target="_blank" rel="noopener"><b>The best Wordle opener is not "crane"</b><span>3Blue1Brown, 13 Feb 2022, 11 min — the addendum</span></a>
       <a href="https://youtu.be/X8jsijhllIA" target="_blank" rel="noopener"><b>But what are Hamming codes?</b><span>3Blue1Brown, 4 Sep 2020, 20 min</span></a>
